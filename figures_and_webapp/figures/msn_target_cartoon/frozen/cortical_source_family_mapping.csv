@@ -1,0 +1,63 @@
+cortical_source,cortical_family,cortical_family_name,cortical_macrogroup
+ACAd,Medial and orbital frontal cortex,"Anterior cingulate area, dorsal part",Medial and orbital frontal cortex
+ACAv,Medial and orbital frontal cortex,"Anterior cingulate area, ventral part",Medial and orbital frontal cortex
+AId,Agranular insular cortex,"Agranular insular area, dorsal part",Agranular insular cortex
+AIp,Agranular insular cortex,"Agranular insular area, posterior part",Agranular insular cortex
+AIv,Agranular insular cortex,"Agranular insular area, ventral part",Agranular insular cortex
+AUDp,Auditory cortex,Primary auditory area,Auditory cortex
+AUDv,Auditory cortex,Ventral auditory area,Auditory cortex
+BLAa-l,Amygdalar sources,"Basolateral amygdalar nucleus, anterior part, lateral source",Amygdalar sources
+BLAa-m,Amygdalar sources,"Basolateral amygdalar nucleus, anterior part, medial source",Amygdalar sources
+BMAp,Amygdalar sources,"Basomedial amygdalar nucleus, posterior part",Amygdalar sources
+ECT,Temporal–rhinal cortex,Ectorhinal area,Temporal–rhinal cortex
+ENTm,Allocortical sources,"Entorhinal area, medial part",Allocortical sources
+GU,Gustatory and visceral cortex,Gustatory area,Gustatory and visceral cortex
+ILA,Medial and orbital frontal cortex,Infralimbic area,Medial and orbital frontal cortex
+LA,Amygdalar sources,Lateral amygdalar nucleus,Amygdalar sources
+MOp-ll,Limb/trunk motor,"Primary motor area, lower limb",Limb/trunk motor
+MOp-mi,Oral/facial motor,"Primary motor area, inner mouth",Oral/facial motor
+MOp-mo,Oral/facial motor,"Primary motor area, outer mouth",Oral/facial motor
+MOp-tr,Limb/trunk motor,"Primary motor area, trunk",Limb/trunk motor
+MOp-ul,Limb/trunk motor,"Primary motor area, upper limb",Limb/trunk motor
+MOs-fef,Other paper-defined MOs specializations,"Secondary motor area, paper-defined frontal-eye-field source",Other paper-defined MOs specializations
+MOs-ll,Limb/trunk motor,"Secondary motor area, lower limb",Limb/trunk motor
+MOs-mi,Oral/facial motor,"Secondary motor area, inner mouth",Oral/facial motor
+MOs-mo,Oral/facial motor,"Secondary motor area, outer mouth",Oral/facial motor
+MOs-rp1,Other paper-defined MOs specializations,"Secondary motor area, rostral pole 1",Other paper-defined MOs specializations
+MOs-rp2,Other paper-defined MOs specializations,"Secondary motor area, rostral pole 2",Other paper-defined MOs specializations
+MOs-tr,Limb/trunk motor,"Secondary motor area, trunk",Limb/trunk motor
+MOs-ul,Limb/trunk motor,"Secondary motor area, upper limb",Limb/trunk motor
+ORBl,Medial and orbital frontal cortex,"Orbital area, lateral part",Medial and orbital frontal cortex
+ORBm,Medial and orbital frontal cortex,"Orbital area, medial part",Medial and orbital frontal cortex
+ORBvl,Medial and orbital frontal cortex,"Orbital area, ventrolateral part",Medial and orbital frontal cortex
+PERI,Temporal–rhinal cortex,Perirhinal area,Temporal–rhinal cortex
+PIR,Allocortical sources,Piriform area,Allocortical sources
+PLd,Medial and orbital frontal cortex,"Prelimbic area, dorsal source",Medial and orbital frontal cortex
+PLd-L6,Medial and orbital frontal cortex,"Prelimbic area, dorsal source, layer 6",Medial and orbital frontal cortex
+PLv,Medial and orbital frontal cortex,"Prelimbic area, ventral source",Medial and orbital frontal cortex
+PTLp-cl,Posterior association cortex,"Posterior parietal association area, caudolateral source",Posterior association cortex
+PTLp-cm,Posterior association cortex,"Posterior parietal association area, caudomedial source",Posterior association cortex
+PTLp-r,Posterior association cortex,"Posterior parietal association area, rostral source",Posterior association cortex
+RSPagl,Posterior association cortex,"Retrosplenial area, lateral agranular part",Posterior association cortex
+RSPd,Posterior association cortex,"Retrosplenial area, dorsal part",Posterior association cortex
+RSPv,Posterior association cortex,"Retrosplenial area, ventral part",Posterior association cortex
+SSp-BFD-ll,Somatosensory cortex,Barrel-field source assigned to the lower-limb-related projectome domain,Somatosensory cortex
+SSp-BFD-mo,Somatosensory cortex,Barrel-field source assigned to the outer-mouth-related projectome domain,Somatosensory cortex
+SSp-BFD-tr,Somatosensory cortex,Barrel-field source assigned to the trunk-related projectome domain,Somatosensory cortex
+SSp-BFD-ul,Somatosensory cortex,Barrel-field source assigned to the upper-limb-related projectome domain,Somatosensory cortex
+SSp-ll,Somatosensory cortex,"Primary somatosensory area, lower limb",Somatosensory cortex
+SSp-mi,Somatosensory cortex,"Primary somatosensory area, inner mouth",Somatosensory cortex
+SSp-mo,Somatosensory cortex,"Primary somatosensory area, outer mouth",Somatosensory cortex
+SSp-tr,Somatosensory cortex,"Primary somatosensory area, trunk",Somatosensory cortex
+SSp-ul,Somatosensory cortex,"Primary somatosensory area, upper limb",Somatosensory cortex
+SSs-c,Somatosensory cortex,"Supplemental somatosensory area, caudal source",Somatosensory cortex
+SSs-r,Somatosensory cortex,"Supplemental somatosensory area, rostral source",Somatosensory cortex
+TEa-c,Temporal–rhinal cortex,"Temporal association area, caudal source",Temporal–rhinal cortex
+TEa-r,Temporal–rhinal cortex,"Temporal association area, rostral source",Temporal–rhinal cortex
+VISC-c,Gustatory and visceral cortex,"Visceral area, caudal source",Gustatory and visceral cortex
+VISC-r,Gustatory and visceral cortex,"Visceral area, rostral source",Gustatory and visceral cortex
+VISal,Visual cortex,Anterolateral visual area,Visual cortex
+VISam,Visual cortex,Anteromedial visual area,Visual cortex
+VISl,Visual cortex,Lateral visual area,Visual cortex
+VISp,Visual cortex,Primary visual area,Visual cortex
+VISpm,Visual cortex,Posteromedial visual area,Visual cortex

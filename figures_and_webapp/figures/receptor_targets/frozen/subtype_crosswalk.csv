@@ -1,0 +1,19 @@
+cluster,subtype,family,marker,origin,projection,color
+18,Calb1:Ccdc192,Calb1,Calb1+,Unknown,n.d.,#888183
+14,Calb1:Lpar1,Calb1,Vglut2+/Calb1+,SNc (SNl),tCP,#702b25
+5,Calb1:Pde11a,Calb1,Calb1+,"VTA, SNc","cNAc, lateral stripe of striatum and/or medial CP",#98382e
+12,Calb1:Chrm2,Calb1,Anxa1+/Aldh1a1+/Vglut2+/Calb1+,"VTA, CLi, IF",dmNAc,#e07641
+6,Calb1:Kctd8,Calb1,Vglut2+/Calb1+,"VTA, CLi, IF","vmNAc, mPFC and/or amygdalar nuclei",#dd6d3e
+11,Calb1:Stac,Calb1,Anxa1+/Aldh1a1+/Vglut2+/Calb1+,"VTA, CLi, IF",dmNAc,#ce4634
+19,Calb1:Gipr,Calb1,Vip+/Calb1+,"PaG, CLi",central amygdala (lateral) and BST,#878081
+13,Calb1:Sox6,Calb1,Calb1+/Sox6+,"VTA, SNc",n.d.,#ebb557
+9,Calb1:Sulf1,Calb1,Vglut2+/Calb1+,"VTA, SNc, CLi","vmNAc, mPFC and/or amygdalar nuclei",#efc95d
+7,Calb1:Ptprt,Calb1,Vglut2+/Calb1+,"VTA, CLi","vmNAc, mPFC and/or amygdalar nuclei",#f4e368
+2,Sox6:Arhgap28,Sox6,Sox6+/Aldh1a1-,"SNc, RRF",ventrolateral CP,#4a61a8
+8,Sox6:Kcnmb2,Sox6,Aldh1a1+/Sox6+,SNc,dorsal CP,#3d4a9a
+10,Sox6:Vcan,Sox6,Anxa1+/Aldh1a1+/Sox6+,SNc,dorsal CP,#343790
+4,Sox6:Tafa1,Sox6,Anxa1+/Aldh1a1+/Sox6+,SNc,dorsal CP,#5d7ebc
+3,Sox6:March3,Sox6,Sox6+/Aldh1a1-,"VTA, SNc, RRF",ventrolateral CP,#a4cde4
+1,Sox6:Tmem132d,Sox6,Calb1+/Sox6+/Aldh1a1-,"VTA, SNc, RRF",ventromedial CP / rostral cNAc,#b5d9e7
+15,Gad2:Egfr,Gad2,Crhbp+,"VTA, IF",islands of Calleja and perimeter dmNAc,#598c53
+20,Gad2:Ebf2,Gad2,Crhbp+,"VTA, IF",islands of Calleja and perimeter dmNAc,#87bd5a

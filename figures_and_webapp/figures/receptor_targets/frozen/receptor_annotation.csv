@@ -1,0 +1,730 @@
+gene,type,family,tier,n_ligands,n_approved
+Styk1,Catalytic,Type XX RTKs: STYK1,ORPHAN,0,0
+Gucy1b1,Catalytic,Nitric oxide (NO)-sensitive (soluble) guanylyl cyclase,ORPHAN,0,0
+Gucy1a2,Catalytic,Nitric oxide (NO)-sensitive (soluble) guanylyl cyclase,ORPHAN,0,0
+Gucy1a1,Catalytic,Nitric oxide (NO)-sensitive (soluble) guanylyl cyclase,ORPHAN,0,0
+Ifngr2,Catalytic,Interferon receptor family,ORPHAN,0,0
+Ifngr1,Catalytic,Interferon receptor family,ORPHAN,0,0
+Ifnar2,Catalytic,Interferon receptor family,ORPHAN,0,0
+Ifnar1,Catalytic,Interferon receptor family,APPROVED,3,2
+Itgb8,Catalytic,Integrins,LIGAND,1,0
+Itgb7,Catalytic,Integrins,LIGAND,1,0
+Itgb6,Catalytic,Integrins,LIGAND,1,0
+Itgb5,Catalytic,Integrins,LIGAND,1,0
+Itgb4,Catalytic,Integrins,ORPHAN,0,0
+Itgb3,Catalytic,Integrins,LIGAND,1,0
+Itgb2,Catalytic,Integrins,LIGAND,1,0
+Itgb1,Catalytic,Integrins,LIGAND,1,0
+Itgax,Catalytic,Integrins,ORPHAN,0,0
+Itgav,Catalytic,Integrins,LIGAND,3,0
+Itgam,Catalytic,Integrins,ORPHAN,0,0
+Itgal,Catalytic,Integrins,APPROVED,5,2
+Itgae,Catalytic,Integrins,ORPHAN,0,0
+Itgad,Catalytic,Integrins,ORPHAN,0,0
+Itga11,Catalytic,Integrins,ORPHAN,0,0
+Itga10,Catalytic,Integrins,ORPHAN,0,0
+Itga9,Catalytic,Integrins,LIGAND,2,0
+Itga8,Catalytic,Integrins,ORPHAN,0,0
+Itga7,Catalytic,Integrins,ORPHAN,0,0
+Itga6,Catalytic,Integrins,ORPHAN,0,0
+Gucy1b2,Catalytic,Nitric oxide (NO)-sensitive (soluble) guanylyl cyclase,ORPHAN,0,0
+Nod1,Catalytic,NOD-like receptor family,LIGAND,2,0
+Nod2,Catalytic,NOD-like receptor family,LIGAND,2,0
+Nlrc3,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Ptprk,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Ptprj,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,1,0
+Ptprh,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Ptprg,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,1,0
+Ptprf,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,1,0
+Ptpre,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Ptprd,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,1,0
+Ptprc,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Ptprb,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,2,0
+Ptpra,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Mpl,Catalytic,Prolactin receptor family,APPROVED,6,5
+Prlr,Catalytic,Prolactin receptor family,LIGAND,3,0
+Ghr,Catalytic,Prolactin receptor family,APPROVED,6,5
+Itga5,Catalytic,Integrins,LIGAND,1,0
+Csf3r,Catalytic,Prolactin receptor family,APPROVED,4,2
+Nlrp14,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrp12,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrp10,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrp9b,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrp6,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrp5,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrp4e,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrp3,Catalytic,NOD-like receptor family,LIGAND,25,0
+Nlrp1a,Catalytic,NOD-like receptor family,LIGAND,1,0
+Ciita,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrx1,Catalytic,NOD-like receptor family,LIGAND,1,0
+Nlrc5,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Nlrc4,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Epor,Catalytic,Prolactin receptor family,APPROVED,3,2
+Ptprm,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,1,0
+Itga4,Catalytic,Integrins,APPROVED,7,2
+Itga2b,Catalytic,Integrins,ORPHAN,0,0
+Il2ra,Catalytic,IL-2 receptor family,APPROVED,2,2
+Il13ra2,Catalytic,IL-2 receptor family,ORPHAN,0,0
+Il17re,Catalytic,IL-17 receptor family,ORPHAN,0,0
+Il17rd,Catalytic,IL-17 receptor family,ORPHAN,0,0
+Il17rc,Catalytic,IL-17 receptor family,ORPHAN,0,0
+Il17rb,Catalytic,IL-17 receptor family,ORPHAN,0,0
+Il17ra,Catalytic,IL-17 receptor family,APPROVED,1,1
+Il23r,Catalytic,IL-12 receptor family,ORPHAN,0,0
+Il12rb2,Catalytic,IL-12 receptor family,ORPHAN,0,0
+Il12rb1,Catalytic,IL-12 receptor family,ORPHAN,0,0
+Ifnlr1,Catalytic,IL-10 receptor family,ORPHAN,0,0
+Il22ra1,Catalytic,IL-10 receptor family,ORPHAN,0,0
+Il20rb,Catalytic,IL-10 receptor family,ORPHAN,0,0
+Il20ra,Catalytic,IL-10 receptor family,ORPHAN,0,0
+Il10rb,Catalytic,IL-10 receptor family,ORPHAN,0,0
+Il10ra,Catalytic,IL-10 receptor family,LIGAND,1,0
+Il22ra2,Catalytic,IL-10 receptor family,ORPHAN,0,0
+Gfral,Catalytic,GDNF Family Receptor (GFR),LIGAND,5,0
+Gfra4,Catalytic,GDNF Family Receptor (GFR),ORPHAN,0,0
+Gfra3,Catalytic,GDNF Family Receptor (GFR),ORPHAN,0,0
+Gfra2,Catalytic,GDNF Family Receptor (GFR),ORPHAN,0,0
+Gfra1,Catalytic,GDNF Family Receptor (GFR),LIGAND,1,0
+Fcer2a,Catalytic,Fc epsilon receptors,LIGAND,1,0
+Fcer1g,Catalytic,Fc epsilon receptors,ORPHAN,0,0
+Ms4a2,Catalytic,Fc epsilon receptors,ORPHAN,0,0
+Fcer1a,Catalytic,Fc epsilon receptors,LIGAND,1,0
+Ryk,Catalytic,Type XV RTKs: RYK,ORPHAN,0,0
+Il2rb,Catalytic,IL-2 receptor family,LIGAND,1,0
+Il2rg,Catalytic,IL-2 receptor family,ORPHAN,0,0
+Il4ra,Catalytic,IL-2 receptor family,APPROVED,8,6
+Il7r,Catalytic,IL-2 receptor family,LIGAND,2,0
+Itga2,Catalytic,Integrins,ORPHAN,0,0
+Itga1,Catalytic,Integrins,ORPHAN,0,0
+Sigirr,Catalytic,Immunoglobulin-like family of IL-1 receptors,LIGAND,1,0
+Il18r1,Catalytic,Immunoglobulin-like family of IL-1 receptors,ORPHAN,0,0
+Il1rl2,Catalytic,Immunoglobulin-like family of IL-1 receptors,APPROVED,3,1
+Il1rl1,Catalytic,Immunoglobulin-like family of IL-1 receptors,ORPHAN,0,0
+Il1r2,Catalytic,Immunoglobulin-like family of IL-1 receptors,ORPHAN,0,0
+Il1r1,Catalytic,Immunoglobulin-like family of IL-1 receptors,ORPHAN,0,0
+Tnfrsf14,Catalytic,Immune checkpoint catalytic receptors,LIGAND,3,0
+Cd40,Catalytic,Immune checkpoint catalytic receptors,LIGAND,3,0
+Osmr,Catalytic,IL-6 receptor family,LIGAND,1,0
+Lifr,Catalytic,IL-6 receptor family,ORPHAN,0,0
+Lepr,Catalytic,IL-6 receptor family,LIGAND,1,0
+Itga3,Catalytic,Integrins,LIGAND,1,0
+Cntfr,Catalytic,IL-6 receptor family,ORPHAN,0,0
+Il27ra,Catalytic,IL-6 receptor family,ORPHAN,0,0
+Il11ra1,Catalytic,IL-6 receptor family,ORPHAN,0,0
+Il6st,Catalytic,IL-6 receptor family,ORPHAN,0,0
+Il6ra,Catalytic,IL-6 receptor family,APPROVED,2,1
+Csf2rb,Catalytic,IL-3 receptor family,ORPHAN,0,0
+Csf2ra,Catalytic,IL-3 receptor family,LIGAND,2,0
+Il5ra,Catalytic,IL-3 receptor family,APPROVED,2,1
+Il3ra,Catalytic,IL-3 receptor family,APPROVED,2,1
+Crlf2,Catalytic,IL-2 receptor family,ORPHAN,0,0
+Il21r,Catalytic,IL-2 receptor family,ORPHAN,0,0
+Il15ra,Catalytic,IL-2 receptor family,LIGAND,1,0
+Il13ra1,Catalytic,IL-2 receptor family,LIGAND,1,0
+Il9r,Catalytic,IL-2 receptor family,ORPHAN,0,0
+Il31ra,Catalytic,IL-6 receptor family,APPROVED,1,1
+Ptprn,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Nlrp2,Catalytic,NOD-like receptor family,ORPHAN,0,0
+Ptpro,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,1,0
+Fgfr2,Catalytic,Type V RTKs: FGF (fibroblast growth factor) receptor family,APPROVED,25,7
+Fgfr1,Catalytic,Type V RTKs: FGF (fibroblast growth factor) receptor family,APPROVED,49,12
+Ptk7,Catalytic,Type VI RTKs: PTK7/CCK4,ORPHAN,0,0
+Ntrk3,Catalytic,Type VII RTKs: Neurotrophin receptor/Trk family,APPROVED,18,4
+Ptprn2,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Ntrk1,Catalytic,Type VII RTKs: Neurotrophin receptor/Trk family,APPROVED,34,6
+Ror2,Catalytic,Type VIII RTKs: ROR family ,ORPHAN,0,0
+Ror1,Catalytic,Type VIII RTKs: ROR family ,ORPHAN,0,0
+Musk,Catalytic,Type IX RTKs: MuSK,LIGAND,2,0
+Flt4,Catalytic,Type IV RTKs: VEGF (vascular endothelial growth factor) receptor family,APPROVED,32,8
+Kdr,Catalytic,Type IV RTKs: VEGF (vascular endothelial growth factor) receptor family,APPROVED,108,27
+Flt1,Catalytic,Type IV RTKs: VEGF (vascular endothelial growth factor) receptor family,APPROVED,35,6
+Erbb4,Catalytic,Type I RTKs: ErbB (epidermal growth factor) receptor family,APPROVED,23,4
+Fgfr3,Catalytic,Type V RTKs: FGF (fibroblast growth factor) receptor family,APPROVED,28,6
+Erbb3,Catalytic,Type I RTKs: ErbB (epidermal growth factor) receptor family,APPROVED,13,1
+Egfr,Catalytic,Type I RTKs: ErbB (epidermal growth factor) receptor family,APPROVED,157,48
+Acvr1c,Catalytic,Type I receptor serine/threonine kinases,LIGAND,1,0
+Bmpr1b,Catalytic,Type I receptor serine/threonine kinases,LIGAND,5,0
+Tgfbr1,Catalytic,Type I receptor serine/threonine kinases,LIGAND,20,0
+Acvr1b,Catalytic,Type I receptor serine/threonine kinases,LIGAND,5,0
+Bmpr1a,Catalytic,Type I receptor serine/threonine kinases,LIGAND,7,0
+Acvr1,Catalytic,Type I receptor serine/threonine kinases,APPROVED,12,1
+Acvrl1,Catalytic,Type I receptor serine/threonine kinases,LIGAND,7,0
+Insrr,Catalytic,Type II RTKs: Insulin receptor family,LIGAND,1,0
+Igf1r,Catalytic,Type II RTKs: Insulin receptor family,APPROVED,21,5
+Insr,Catalytic,Type II RTKs: Insulin receptor family,APPROVED,11,4
+Tgfbr2,Catalytic,Type II receptor serine/threonine kinases,LIGAND,7,0
+Bmpr2,Catalytic,Type II receptor serine/threonine kinases,APPROVED,2,1
+Erbb2,Catalytic,Type I RTKs: ErbB (epidermal growth factor) receptor family,APPROVED,43,17
+Amhr2,Catalytic,Type II receptor serine/threonine kinases,ORPHAN,0,0
+Fgfr4,Catalytic,Type V RTKs: FGF (fibroblast growth factor) receptor family,APPROVED,22,5
+Epha2,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,8,0
+Ddr2,Catalytic,Type XVI RTKs: DDR (collagen receptor) family,APPROVED,11,3
+Ddr1,Catalytic,Type XVI RTKs: DDR (collagen receptor) family,APPROVED,18,2
+Ros1,Catalytic,Type XVII RTKs: ROS receptors,APPROVED,7,4
+Lmtk3,Catalytic,Type XVIII RTKs: LMR family,ORPHAN,0,0
+Lmtk2,Catalytic,Type XVIII RTKs: LMR family,ORPHAN,0,0
+Aatk,Catalytic,Type XVIII RTKs: LMR family,ORPHAN,0,0
+Mst1r,Catalytic,Type X RTKs: HGF (hepatocyte growth factor) receptor family,LIGAND,6,0
+Met,Catalytic,Type X RTKs: HGF (hepatocyte growth factor) receptor family,APPROVED,54,11
+Alk,Catalytic,Type XIX RTKs: Leukocyte tyrosine kinase (LTK) receptor family,APPROVED,32,13
+Ltk,Catalytic,Type XIX RTKs: Leukocyte tyrosine kinase (LTK) receptor family,APPROVED,6,1
+Ret,Catalytic,Type XIV RTKs: RET,APPROVED,35,12
+Mertk,Catalytic,"Type XI RTKs: TAM (TYRO3-, AXL- and MER-TK) receptor family",APPROVED,20,1
+Tyro3,Catalytic,"Type XI RTKs: TAM (TYRO3-, AXL- and MER-TK) receptor family",LIGAND,10,0
+Epha1,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,2,0
+Axl,Catalytic,"Type XI RTKs: TAM (TYRO3-, AXL- and MER-TK) receptor family",APPROVED,25,1
+Tie1,Catalytic,Type XII RTKs: TIE family of angiopoietin receptors,LIGAND,4,0
+Ephb6,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,1,0
+Ephb4,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,5,0
+Ephb3,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,2,0
+Ephb2,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,4,0
+Ephb1,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,2,0
+Epha10,Catalytic,Type XIII RTKs: Ephrin receptor family,ORPHAN,0,0
+Epha8,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,4,0
+Epha7,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,4,0
+Epha6,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,1,0
+Epha5,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,3,0
+Epha4,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,2,0
+Epha3,Catalytic,Type XIII RTKs: Ephrin receptor family,LIGAND,6,0
+Tek,Catalytic,Type XII RTKs: TIE family of angiopoietin receptors,LIGAND,11,0
+Acvr2b,Catalytic,Type II receptor serine/threonine kinases,LIGAND,1,0
+Ntrk2,Catalytic,Type VII RTKs: Neurotrophin receptor/Trk family,APPROVED,18,3
+Flt3,Catalytic,"Type III RTKs: PDGFR, CSFR, Kit, FLT3 receptor family",APPROVED,82,11
+Gucy2g,Catalytic,Transmembrane guanylyl cyclases,ORPHAN,0,0
+Gucy2f,Catalytic,Transmembrane guanylyl cyclases,LIGAND,2,0
+Gucy2e,Catalytic,Transmembrane guanylyl cyclases,LIGAND,2,0
+Gucy2d,Catalytic,Transmembrane guanylyl cyclases,LIGAND,1,0
+Npr3,Catalytic,Transmembrane guanylyl cyclases,LIGAND,6,0
+Gucy2c,Catalytic,Transmembrane guanylyl cyclases,APPROVED,12,3
+Npr2,Catalytic,Transmembrane guanylyl cyclases,APPROVED,10,2
+Npr1,Catalytic,Transmembrane guanylyl cyclases,APPROVED,14,1
+Tlr11,Catalytic,Toll-like receptor family,ORPHAN,0,0
+Tlr9,Catalytic,Toll-like receptor family,APPROVED,2,1
+Tlr8,Catalytic,Toll-like receptor family,LIGAND,8,0
+Tlr7,Catalytic,Toll-like receptor family,APPROVED,10,2
+Tlr6,Catalytic,Toll-like receptor family,ORPHAN,0,0
+Tlr5,Catalytic,Toll-like receptor family,LIGAND,1,0
+Tlr4,Catalytic,Toll-like receptor family,APPROVED,8,1
+Tlr3,Catalytic,Toll-like receptor family,LIGAND,1,0
+Tlr2,Catalytic,Toll-like receptor family,LIGAND,6,0
+Tlr1,Catalytic,Toll-like receptor family,ORPHAN,0,0
+Dhx58,Catalytic,RIG-I-like receptor family,ORPHAN,0,0
+Ifih1,Catalytic,RIG-I-like receptor family,ORPHAN,0,0
+Rigi,Catalytic,RIG-I-like receptor family,LIGAND,1,0
+Ptprz1,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Acvr2a,Catalytic,Type II receptor serine/threonine kinases,LIGAND,1,0
+Ptprt,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Ptprs,Catalytic,Receptor tyrosine phosphatase (RTP) family,LIGAND,2,0
+Ptprr,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Ptprq,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Tnfrsf1a,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,3,0
+Tnfrsf1b,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,2,0
+Ptpru,Catalytic,Receptor tyrosine phosphatase (RTP) family,ORPHAN,0,0
+Tnfrsf4,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,4,0
+Ltbr,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,2,0
+Csf1r,Catalytic,"Type III RTKs: PDGFR, CSFR, Kit, FLT3 receptor family",APPROVED,51,9
+Kit,Catalytic,"Type III RTKs: PDGFR, CSFR, Kit, FLT3 receptor family",APPROVED,58,13
+Pdgfra,Catalytic,"Type III RTKs: PDGFR, CSFR, Kit, FLT3 receptor family",APPROVED,27,5
+Tgfbr3,Catalytic,Type III receptor serine/threonine kinases,ORPHAN,0,0
+Edar,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Eda2r,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Tnfrsf23,Catalytic,Tumour necrosis factor (TNF) receptor family,ORPHAN,0,0
+Tnfrsf22,Catalytic,Tumour necrosis factor (TNF) receptor family,ORPHAN,0,0
+Tnfrsf21,Catalytic,Tumour necrosis factor (TNF) receptor family,ORPHAN,0,0
+Relt,Catalytic,Tumour necrosis factor (TNF) receptor family,ORPHAN,0,0
+Tnfrsf19,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Tnfrsf18,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Tnfrsf17,Catalytic,Tumour necrosis factor (TNF) receptor family,APPROVED,7,2
+Pdgfrb,Catalytic,"Type III RTKs: PDGFR, CSFR, Kit, FLT3 receptor family",APPROVED,51,9
+Ngfr,Catalytic,Tumour necrosis factor (TNF) receptor family,APPROVED,5,1
+Fas,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Tnfrsf8,Catalytic,Tumour necrosis factor (TNF) receptor family,APPROVED,3,1
+Tnfrsf9,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,4,0
+Tnfrsf10b,Catalytic,Tumour necrosis factor (TNF) receptor family,APPROVED,3,1
+Cd27,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Tnfrsf11b,Catalytic,Tumour necrosis factor (TNF) receptor family,ORPHAN,0,0
+Tnfrsf13c,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,2,0
+Tnfrsf11a,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Tnfrsf13b,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,2,0
+Tnfrsf12a,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+Tnfrsf25,Catalytic,Tumour necrosis factor (TNF) receptor family,LIGAND,1,0
+F2r,GPCR,Proteinase-activated receptors,APPROVED,7,1
+Rxfp4,GPCR,Relaxin family peptide receptors,LIGAND,50,0
+Sstr2,GPCR,Somatostatin receptors,APPROVED,123,16
+Rxfp2,GPCR,Relaxin family peptide receptors,LIGAND,28,0
+Rxfp1,GPCR,Relaxin family peptide receptors,LIGAND,33,0
+Qrfpr,GPCR,QRFP receptor,LIGAND,16,0
+F2rl3,GPCR,Proteinase-activated receptors,LIGAND,10,0
+F2rl2,GPCR,Proteinase-activated receptors,ORPHAN,0,0
+F2rl1,GPCR,Proteinase-activated receptors,LIGAND,29,0
+Sstr1,GPCR,Somatostatin receptors,APPROVED,31,1
+Rxfp3,GPCR,Relaxin family peptide receptors,LIGAND,43,0
+Ptger2,GPCR,Prostanoid receptors,APPROVED,60,12
+Ptgir,GPCR,Prostanoid receptors,APPROVED,41,9
+Ptgfr,GPCR,Prostanoid receptors,APPROVED,40,10
+Ptger4,GPCR,Prostanoid receptors,APPROVED,89,16
+Ptger3,GPCR,Prostanoid receptors,APPROVED,94,20
+Ptger1,GPCR,Prostanoid receptors,APPROVED,50,11
+Ptgdr2,GPCR,Prostanoid receptors,APPROVED,45,4
+Ptgdr,GPCR,Prostanoid receptors,APPROVED,38,4
+Prlhr,GPCR,Prolactin-releasing peptide receptor,LIGAND,11,0
+Prokr2,GPCR,Prokineticin receptors,LIGAND,8,0
+Sstr3,GPCR,Somatostatin receptors,APPROVED,79,9
+Prokr1,GPCR,Prokineticin receptors,LIGAND,10,0
+Tbxa2r,GPCR,Prostanoid receptors,APPROVED,53,2
+Sstr4,GPCR,Somatostatin receptors,LIGAND,35,0
+Tas1r3,GPCR,Taste 1 receptors,LIGAND,1,0
+Sucnr1,GPCR,Succinate receptor,LIGAND,16,0
+Ptafr,GPCR,Platelet-activating factor receptor,APPROVED,44,1
+Vipr2,GPCR,VIP and PACAP receptors,LIGAND,67,0
+Vipr1,GPCR,VIP and PACAP receptors,LIGAND,79,0
+Adcyap1r1,GPCR,VIP and PACAP receptors,LIGAND,72,0
+Oxtr,GPCR,Vasopressin and oxytocin receptors,APPROVED,59,8
+Avpr2,GPCR,Vasopressin and oxytocin receptors,APPROVED,74,8
+Avpr1b,GPCR,Vasopressin and oxytocin receptors,APPROVED,43,6
+Avpr1a,GPCR,Vasopressin and oxytocin receptors,APPROVED,72,10
+Uts2r,GPCR,Urotensin receptor,LIGAND,40,0
+Taar1,GPCR,Trace amine receptor,APPROVED,37,3
+Trhr2,GPCR,Thyrotropin-releasing hormone receptors,APPROVED,4,1
+Sstr5,GPCR,Somatostatin receptors,APPROVED,81,8
+Trhr,GPCR,Thyrotropin-releasing hormone receptors,APPROVED,8,5
+Tas1r1,GPCR,Taste 1 receptors,ORPHAN,0,0
+Tacr3,GPCR,Tachykinin receptors,APPROVED,53,1
+Tacr2,GPCR,Tachykinin receptors,LIGAND,36,0
+Tacr1,GPCR,Tachykinin receptors,APPROVED,63,5
+Taar9,GPCR,"TAAR2, TAAR3, TAAR4p, TAAR5, TAAR6, TAAR8, TAAR9",ORPHAN,0,0
+Taar8b,GPCR,"TAAR2, TAAR3, TAAR4p, TAAR5, TAAR6, TAAR8, TAAR9",ORPHAN,0,0
+Taar6,GPCR,"TAAR2, TAAR3, TAAR4p, TAAR5, TAAR6, TAAR8, TAAR9",ORPHAN,0,0
+Taar5,GPCR,"TAAR2, TAAR3, TAAR4p, TAAR5, TAAR6, TAAR8, TAAR9",LIGAND,2,0
+Taar4,GPCR,"TAAR2, TAAR3, TAAR4p, TAAR5, TAAR6, TAAR8, TAAR9",APPROVED,5,3
+Taar3,GPCR,"TAAR2, TAAR3, TAAR4p, TAAR5, TAAR6, TAAR8, TAAR9",LIGAND,1,0
+Taar2,GPCR,"TAAR2, TAAR3, TAAR4p, TAAR5, TAAR6, TAAR8, TAAR9",ORPHAN,0,0
+Tas1r2,GPCR,Taste 1 receptors,LIGAND,1,0
+Pth2r,GPCR,Parathyroid hormone receptors,APPROVED,35,2
+Htr1a,GPCR,5-Hydroxytryptamine receptors,APPROVED,124,41
+P2ry14,GPCR,P2Y receptors,LIGAND,32,0
+Mrgprd,GPCR,Class A Orphans with emerging pharmacology,LIGAND,3,0
+Mrgpre,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+P2ry10,GPCR,Class A Orphans with emerging pharmacology,LIGAND,4,0
+Gpr20,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr22,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr26,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr33,GPCR,Class A Orphans with no pharmacology,APPROVED,1,1
+Gpr45,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr50,GPCR,Class A Orphans with no pharmacology,LIGAND,1,0
+Gpr62,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr183,GPCR,Class A Orphans with emerging pharmacology,LIGAND,16,0
+Gpr82,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr141,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr149,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr150,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Ackr5,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr153,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr161,GPCR,Class A Orphans with no pharmacology,LIGAND,1,0
+Gpr176,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Mrgprf,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Mrgprg,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr21,GPCR,Class A Orphans with only surrogate ligands,ORPHAN,0,0
+Gpr135,GPCR,Class A Orphans with no pharmacology,ORPHAN,0,0
+Gpr174,GPCR,Class A Orphans with emerging pharmacology,LIGAND,1,0
+Gpr173,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr171,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr19,GPCR,Class A Orphans with emerging pharmacology,LIGAND,1,0
+Gpr25,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr31c,GPCR,Class A Orphans with emerging pharmacology,LIGAND,2,0
+Gpr34,GPCR,Class A Orphans with emerging pharmacology,LIGAND,3,0
+Gpr35,GPCR,Class A Orphans with emerging pharmacology,APPROVED,17,3
+Gpr37,GPCR,Class A Orphans with emerging pharmacology,LIGAND,2,0
+Gpr37l1,GPCR,Class A Orphans with emerging pharmacology,LIGAND,1,0
+Gpr39,GPCR,Class A Orphans with emerging pharmacology,LIGAND,3,0
+Gpr61,GPCR,Class A Orphans with emerging pharmacology,LIGAND,7,0
+Gpr63,GPCR,Class A Orphans with emerging pharmacology,LIGAND,3,0
+Gpr65,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr68,GPCR,Class A Orphans with emerging pharmacology,APPROVED,6,1
+Gpr75,GPCR,Class A Orphans with emerging pharmacology,LIGAND,1,0
+Gpr83,GPCR,Class A Orphans with emerging pharmacology,LIGAND,4,0
+Gpr87,GPCR,Class A Orphans with emerging pharmacology,LIGAND,3,0
+Gpr101,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr132,GPCR,Class A Orphans with emerging pharmacology,LIGAND,4,0
+Gpr139,GPCR,Class A Orphans with emerging pharmacology,LIGAND,14,0
+Gpr142,GPCR,Class A Orphans with emerging pharmacology,LIGAND,1,0
+Gpr146,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr151,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr160,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr162,GPCR,Class A Orphans with emerging pharmacology,ORPHAN,0,0
+Gpr27,GPCR,Class A Orphans with only surrogate ligands,LIGAND,3,0
+Gpr52,GPCR,Class A Orphans with only surrogate ligands,LIGAND,4,0
+Gpr85,GPCR,Class A Orphans with only surrogate ligands,ORPHAN,0,0
+Gpr88,GPCR,Class A Orphans with only surrogate ligands,LIGAND,3,0
+Drd4,GPCR,Dopamine receptors,APPROVED,57,22
+Drd5,GPCR,Dopamine receptors,APPROVED,32,14
+Ednra,GPCR,Endothelin receptors,APPROVED,40,12
+Ednrb,GPCR,Endothelin receptors,APPROVED,31,9
+Fpr1,GPCR,Formylpeptide receptors,APPROVED,51,4
+Fpr2,GPCR,Formylpeptide receptors,LIGAND,63,0
+Fpr3,GPCR,Formylpeptide receptors,LIGAND,9,0
+Ffar1,GPCR,Free fatty acid receptors,APPROVED,22,1
+Ffar2,GPCR,Free fatty acid receptors,LIGAND,19,0
+Ffar3,GPCR,Free fatty acid receptors,LIGAND,8,0
+Ffar4,GPCR,Free fatty acid receptors,LIGAND,13,0
+Gabbr1,GPCR,GABA<sub>B</sub> receptors,LIGAND,16,0
+Gabbr2,GPCR,GABA<sub>B</sub> receptors,LIGAND,1,0
+Galr1,GPCR,Galanin receptors,LIGAND,114,0
+Galr2,GPCR,Galanin receptors,LIGAND,151,0
+Galr3,GPCR,Galanin receptors,LIGAND,56,0
+Ghsr,GPCR,Ghrelin receptor,APPROVED,42,3
+Ghrhr,GPCR,Glucagon receptor family,APPROVED,31,2
+Gipr,GPCR,Glucagon receptor family,APPROVED,24,1
+Glp1r,GPCR,Glucagon receptor family,APPROVED,50,13
+Glp2r,GPCR,Glucagon receptor family,APPROVED,12,1
+Gcgr,GPCR,Glucagon receptor family,APPROVED,29,3
+Sctr,GPCR,Glucagon receptor family,APPROVED,12,1
+Drd3,GPCR,Dopamine receptors,APPROVED,77,37
+Gpr15,GPCR,Class A Orphans with emerging pharmacology,LIGAND,2,0
+Drd2,GPCR,Dopamine receptors,APPROVED,112,63
+Crhr2,GPCR,Corticotropin-releasing factor receptors,LIGAND,39,0
+Gpr156,GPCR,Class C Orphans,ORPHAN,0,0
+Gpr158,GPCR,Class C Orphans,ORPHAN,0,0
+Gpr179,GPCR,Class C Orphans,ORPHAN,0,0
+Gprc5a,GPCR,Class C Orphans,ORPHAN,0,0
+Gprc5b,GPCR,Class C Orphans,ORPHAN,0,0
+Gprc5c,GPCR,Class C Orphans,ORPHAN,0,0
+Gprc5d,GPCR,Class C Orphans,APPROVED,1,1
+Gprc6a,GPCR,Class C Orphans,LIGAND,10,0
+Fzd1,GPCR,Class Frizzled GPCRs,LIGAND,1,0
+Fzd2,GPCR,Class Frizzled GPCRs,LIGAND,1,0
+Fzd3,GPCR,Class Frizzled GPCRs,ORPHAN,0,0
+Fzd4,GPCR,Class Frizzled GPCRs,LIGAND,5,0
+Fzd5,GPCR,Class Frizzled GPCRs,LIGAND,1,0
+Fzd6,GPCR,Class Frizzled GPCRs,LIGAND,4,0
+Fzd7,GPCR,Class Frizzled GPCRs,LIGAND,4,0
+Fzd8,GPCR,Class Frizzled GPCRs,APPROVED,2,1
+Fzd9,GPCR,Class Frizzled GPCRs,ORPHAN,0,0
+Fzd10,GPCR,Class Frizzled GPCRs,ORPHAN,0,0
+Smo,GPCR,Class Frizzled GPCRs,APPROVED,17,3
+C3ar1,GPCR,Complement peptide receptors,LIGAND,24,0
+C5ar1,GPCR,Complement peptide receptors,APPROVED,30,1
+C5ar2,GPCR,Complement peptide receptors,LIGAND,12,0
+Crhr1,GPCR,Corticotropin-releasing factor receptors,APPROVED,34,1
+Drd1,GPCR,Dopamine receptors,APPROVED,47,18
+Fshr,GPCR,Glycoprotein hormone receptors,APPROVED,3,1
+Gpr12,GPCR,Class A Orphans with emerging pharmacology,LIGAND,2,0
+Gpr4,GPCR,Class A Orphans with emerging pharmacology,LIGAND,3,0
+Celsr2,GPCR,Adhesion Class GPCRs,LIGAND,1,0
+Celsr3,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrd1,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrd2-ps,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgre1,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgre4,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgre5,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrf1,GPCR,Adhesion Class GPCRs,LIGAND,1,0
+Adgrf2,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrf3,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Celsr1,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrf4,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrg1,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrg2,GPCR,Adhesion Class GPCRs,LIGAND,1,0
+Adgrg3,GPCR,Adhesion Class GPCRs,APPROVED,1,1
+Adgrg4,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrg5,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrg6,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrg7,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrl1,GPCR,Adhesion Class GPCRs,LIGAND,3,0
+Adgrl2,GPCR,Adhesion Class GPCRs,LIGAND,3,0
+Adgrl3,GPCR,Adhesion Class GPCRs,LIGAND,2,0
+Adgrf5,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrb3,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrb2,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrb1,GPCR,Adhesion Class GPCRs,LIGAND,1,0
+Htr1b,GPCR,5-Hydroxytryptamine receptors,APPROVED,97,30
+Htr1d,GPCR,5-Hydroxytryptamine receptors,APPROVED,92,31
+Htr1f,GPCR,5-Hydroxytryptamine receptors,APPROVED,49,21
+Htr2a,GPCR,5-Hydroxytryptamine receptors,APPROVED,187,67
+Htr2b,GPCR,5-Hydroxytryptamine receptors,APPROVED,127,29
+Htr2c,GPCR,5-Hydroxytryptamine receptors,APPROVED,120,43
+Htr4,GPCR,5-Hydroxytryptamine receptors,APPROVED,68,11
+Htr5a,GPCR,5-Hydroxytryptamine receptors,APPROVED,40,14
+Htr5b,GPCR,5-Hydroxytryptamine receptors,LIGAND,2,0
+Htr6,GPCR,5-Hydroxytryptamine receptors,APPROVED,117,46
+Htr7,GPCR,5-Hydroxytryptamine receptors,APPROVED,131,56
+Chrm1,GPCR,Acetylcholine receptors (muscarinic),APPROVED,148,40
+Chrm2,GPCR,Acetylcholine receptors (muscarinic),APPROVED,131,40
+Chrm3,GPCR,Acetylcholine receptors (muscarinic),APPROVED,99,32
+Chrm4,GPCR,Acetylcholine receptors (muscarinic),APPROVED,110,30
+Chrm5,GPCR,Acetylcholine receptors (muscarinic),APPROVED,76,25
+Adora1,GPCR,Adenosine receptors,APPROVED,133,10
+Adora2a,GPCR,Adenosine receptors,APPROVED,131,10
+Adora2b,GPCR,Adenosine receptors,APPROVED,109,10
+Adora3,GPCR,Adenosine receptors,APPROVED,129,9
+Adgra1,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgra2,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgra3,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrl4,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adgrv1,GPCR,Adhesion Class GPCRs,ORPHAN,0,0
+Adra1a,GPCR,Adrenoceptors,APPROVED,76,37
+Adra1b,GPCR,Adrenoceptors,APPROVED,59,25
+Ccr5,GPCR,Chemokine receptors,APPROVED,38,1
+Ccr6,GPCR,Chemokine receptors,LIGAND,5,0
+Ccr7,GPCR,Chemokine receptors,LIGAND,10,0
+Ccr8,GPCR,Chemokine receptors,LIGAND,9,0
+Ccr9,GPCR,Chemokine receptors,LIGAND,4,0
+Ccr10,GPCR,Chemokine receptors,LIGAND,4,0
+Cxcr1,GPCR,Chemokine receptors,LIGAND,10,0
+Cxcr2,GPCR,Chemokine receptors,LIGAND,27,0
+Cxcr3,GPCR,Chemokine receptors,LIGAND,21,0
+Cxcr4,GPCR,Chemokine receptors,APPROVED,46,6
+Cxcr5,GPCR,Chemokine receptors,LIGAND,2,0
+Cxcr6,GPCR,Chemokine receptors,LIGAND,2,0
+Cx3cr1,GPCR,Chemokine receptors,LIGAND,6,0
+Xcr1,GPCR,Chemokine receptors,LIGAND,3,0
+Ackr1,GPCR,Chemokine receptors,ORPHAN,0,0
+Ackr2,GPCR,Chemokine receptors,ORPHAN,0,0
+Ackr3,GPCR,Chemokine receptors,APPROVED,8,1
+Ackr4,GPCR,Chemokine receptors,LIGAND,6,0
+Gpr182,GPCR,Chemokine receptors,LIGAND,1,0
+Ccrl2,GPCR,Chemokine receptors,LIGAND,1,0
+Cckar,GPCR,Cholecystokinin receptors,APPROVED,45,2
+Cckbr,GPCR,Cholecystokinin receptors,APPROVED,57,1
+Gpr3,GPCR,Class A Orphans with emerging pharmacology,LIGAND,3,0
+Ccr4,GPCR,Chemokine receptors,APPROVED,19,1
+Gpr6,GPCR,Class A Orphans with emerging pharmacology,LIGAND,4,0
+Ccr3,GPCR,Chemokine receptors,LIGAND,35,0
+Ccr1,GPCR,Chemokine receptors,LIGAND,25,0
+Adra1d,GPCR,Adrenoceptors,APPROVED,77,36
+Adra2a,GPCR,Adrenoceptors,APPROVED,93,66
+Adra2b,GPCR,Adrenoceptors,APPROVED,80,58
+Adra2c,GPCR,Adrenoceptors,APPROVED,82,54
+Adrb1,GPCR,Adrenoceptors,APPROVED,78,41
+Adrb2,GPCR,Adrenoceptors,APPROVED,77,43
+Adrb3,GPCR,Adrenoceptors,APPROVED,72,36
+Agtr1a|Agtr1b,GPCR,Angiotensin receptors,APPROVED,54,11
+Agtr2,GPCR,Angiotensin receptors,APPROVED,21,1
+Aplnr,GPCR,Apelin receptor,LIGAND,35,0
+Gpbar1,GPCR,Bile acid receptor,APPROVED,16,3
+Nmbr,GPCR,Bombesin receptors,LIGAND,40,0
+Grpr,GPCR,Bombesin receptors,LIGAND,84,0
+Brs3,GPCR,Bombesin receptors,LIGAND,44,0
+Bdkrb1,GPCR,Bradykinin receptors,APPROVED,71,2
+Bdkrb2,GPCR,Bradykinin receptors,APPROVED,53,5
+Calcr,GPCR,Calcitonin receptors,APPROVED,21,3
+Calcrl,GPCR,Calcitonin receptors,ORPHAN,0,0
+Casr,GPCR,Calcium-sensing receptor,APPROVED,35,6
+Cnr1,GPCR,Cannabinoid receptors,APPROVED,79,4
+Cnr2,GPCR,Cannabinoid receptors,APPROVED,54,2
+Cmklr1,GPCR,Chemerin receptors,LIGAND,12,0
+Cmklr2,GPCR,Chemerin receptors,LIGAND,4,0
+Ccr2,GPCR,Chemokine receptors,LIGAND,37,0
+Lhcgr,GPCR,Glycoprotein hormone receptors,APPROVED,4,1
+Tshr,GPCR,Glycoprotein hormone receptors,APPROVED,3,1
+Gnrhr,GPCR,Gonadotrophin-releasing hormone receptors,APPROVED,77,21
+Npy1r,GPCR,Neuropeptide Y receptors,LIGAND,42,0
+Npy2r,GPCR,Neuropeptide Y receptors,LIGAND,39,0
+Npy4r,GPCR,Neuropeptide Y receptors,LIGAND,52,0
+Npy5r,GPCR,Neuropeptide Y receptors,LIGAND,38,0
+Npy6r,GPCR,Neuropeptide Y receptors,ORPHAN,0,0
+Ntsr1,GPCR,Neurotensin receptors,LIGAND,27,0
+Ntsr2,GPCR,Neurotensin receptors,APPROVED,21,3
+Oprd1,GPCR,Opioid receptors,APPROVED,101,19
+Npbwr1,GPCR,Neuropeptide W/neuropeptide B receptors,LIGAND,10,0
+Oprk1,GPCR,Opioid receptors,APPROVED,135,26
+Oprl1,GPCR,Opioid receptors,LIGAND,59,0
+Opn1mw,GPCR,Opsin receptors,ORPHAN,0,0
+Opn1sw,GPCR,Opsin receptors,ORPHAN,0,0
+Rho,GPCR,Opsin receptors,ORPHAN,0,0
+Opn3,GPCR,Opsin receptors,ORPHAN,0,0
+Opn4,GPCR,Opsin receptors,ORPHAN,0,0
+Hcrtr1,GPCR,Orexin receptors,APPROVED,85,13
+Hcrtr2,GPCR,Orexin receptors,APPROVED,89,12
+Oprm1,GPCR,Opioid receptors,APPROVED,137,31
+Npsr1,GPCR,Neuropeptide S receptor,LIGAND,23,0
+Npffr2,GPCR,Neuropeptide FF/neuropeptide AF receptors,LIGAND,17,0
+Npffr1,GPCR,Neuropeptide FF/neuropeptide AF receptors,LIGAND,18,0
+Pth1r,GPCR,Parathyroid hormone receptors,APPROVED,48,3
+Mchr1,GPCR,Melanin-concentrating hormone receptors,LIGAND,45,0
+Mc1r,GPCR,Melanocortin receptors,APPROVED,13,4
+Mc2r,GPCR,Melanocortin receptors,APPROVED,10,2
+Mc3r,GPCR,Melanocortin receptors,APPROVED,19,4
+Mc4r,GPCR,Melanocortin receptors,APPROVED,20,5
+Mc5r,GPCR,Melanocortin receptors,APPROVED,13,4
+Mtnr1a,GPCR,Melatonin receptors,APPROVED,39,4
+Mtnr1b,GPCR,Melatonin receptors,APPROVED,50,4
+Grm1,GPCR,Metabotropic glutamate receptors,LIGAND,111,0
+Grm2,GPCR,Metabotropic glutamate receptors,LIGAND,75,0
+Grm3,GPCR,Metabotropic glutamate receptors,LIGAND,34,0
+Grm4,GPCR,Metabotropic glutamate receptors,LIGAND,41,0
+Grm5,GPCR,Metabotropic glutamate receptors,APPROVED,148,1
+Grm6,GPCR,Metabotropic glutamate receptors,LIGAND,24,0
+Grm7,GPCR,Metabotropic glutamate receptors,LIGAND,30,0
+Grm8,GPCR,Metabotropic glutamate receptors,LIGAND,25,0
+Nmur1,GPCR,Neuromedin U receptors,LIGAND,21,0
+Nmur2,GPCR,Neuromedin U receptors,LIGAND,23,0
+Gpr107,GPCR,Other non-GPCR 7TM proteins,ORPHAN,0,0
+Gpr137,GPCR,Other non-GPCR 7TM proteins,ORPHAN,0,0
+Opn5,GPCR,Opsin receptors,ORPHAN,0,0
+Gpr157,GPCR,Other non-GPCR 7TM proteins,ORPHAN,0,0
+Lgr4,GPCR,"LGR4, LGR5, LGR6",LIGAND,5,0
+Tpra1,GPCR,Other non-GPCR 7TM proteins,ORPHAN,0,0
+Cysltr1,GPCR,Leukotriene receptors,APPROVED,46,10
+Ltb4r2,GPCR,Leukotriene receptors,LIGAND,15,0
+Ltb4r1,GPCR,Leukotriene receptors,LIGAND,24,0
+Kiss1r,GPCR,Kisspeptin receptor,LIGAND,21,0
+Hcar2,GPCR,Hydroxycarboxylic acid receptors,APPROVED,32,1
+Hcar1,GPCR,Hydroxycarboxylic acid receptors,APPROVED,9,1
+Hrh4,GPCR,Histamine receptors,APPROVED,62,4
+Hrh3,GPCR,Histamine receptors,APPROVED,102,2
+Hrh2,GPCR,Histamine receptors,APPROVED,27,6
+Hrh1,GPCR,Histamine receptors,APPROVED,96,53
+Gper1,GPCR,G protein-coupled estrogen receptor,APPROVED,10,4
+Gpr84,GPCR,"GPR42, GPR84",LIGAND,24,0
+Gpr119,GPCR,"GPR18, GPR55 and GPR119",LIGAND,41,0
+Gpr55,GPCR,"GPR18, GPR55 and GPR119",APPROVED,37,3
+Gpr18,GPCR,"GPR18, GPR55 and GPR119",APPROVED,12,2
+Gpr143,GPCR,GPR143,APPROVED,1,1
+Lgr5,GPCR,"LGR4, LGR5, LGR6",LIGAND,5,0
+Lgr6,GPCR,"LGR4, LGR5, LGR6",LIGAND,8,0
+Cysltr2,GPCR,Leukotriene receptors,APPROVED,47,5
+Lpar2,GPCR,Lysophospholipid (LPA) receptors,LIGAND,27,0
+Oxgr1,GPCR,Oxoglutarate receptor,LIGAND,2,0
+P2ry1,GPCR,P2Y receptors,APPROVED,37,1
+P2ry2,GPCR,P2Y receptors,APPROVED,17,1
+P2ry4,GPCR,P2Y receptors,LIGAND,22,0
+Lpar1,GPCR,Lysophospholipid (LPA) receptors,APPROVED,39,2
+P2ry12,GPCR,P2Y receptors,APPROVED,38,5
+P2ry13,GPCR,P2Y receptors,APPROVED,15,2
+Gpr17,GPCR,"Mas1, BB<sub>3</sub>/Brs3, GPR17",APPROVED,20,2
+P2ry6,GPCR,P2Y receptors,APPROVED,25,1
+S1pr5,GPCR,Lysophospholipid (S1P) receptors,APPROVED,25,6
+S1pr4,GPCR,Lysophospholipid (S1P) receptors,APPROVED,24,4
+S1pr3,GPCR,Lysophospholipid (S1P) receptors,APPROVED,25,3
+S1pr2,GPCR,Lysophospholipid (S1P) receptors,APPROVED,13,1
+S1pr1,GPCR,Lysophospholipid (S1P) receptors,APPROVED,56,9
+Lpar6,GPCR,Lysophospholipid (LPA) receptors,LIGAND,2,0
+Lpar5,GPCR,Lysophospholipid (LPA) receptors,LIGAND,11,0
+Lpar4,GPCR,Lysophospholipid (LPA) receptors,LIGAND,6,0
+Mas1,GPCR,"Mas1, BB<sub>3</sub>/Brs3, GPR17",LIGAND,18,0
+Lpar3,GPCR,Lysophospholipid (LPA) receptors,LIGAND,29,0
+Gabra2,LGIC,GABA<sub>A</sub> receptors,APPROVED,43,8
+Gabra1,LGIC,GABA<sub>A</sub> receptors,APPROVED,45,10
+Scnn1g,LGIC,Epithelial sodium channel (ENaC),ORPHAN,0,0
+Scnn1b,LGIC,Epithelial sodium channel (ENaC),ORPHAN,0,0
+Htr3b,LGIC,5-HT<sub>3</sub> receptors,ORPHAN,0,0
+Asic2,LGIC,Acid-sensing (proton-gated) ion channels (ASICs),APPROVED,6,2
+Asic1,LGIC,Acid-sensing (proton-gated) ion channels (ASICs),APPROVED,28,5
+Htr3a,LGIC,5-HT<sub>3</sub> receptors,ORPHAN,0,0
+Gabra3,LGIC,GABA<sub>A</sub> receptors,APPROVED,42,8
+Asic3,LGIC,Acid-sensing (proton-gated) ion channels (ASICs),APPROVED,18,5
+Gabra4,LGIC,GABA<sub>A</sub> receptors,APPROVED,23,3
+Scnn1a,LGIC,Epithelial sodium channel (ENaC),ORPHAN,0,0
+Gabra6,LGIC,GABA<sub>A</sub> receptors,APPROVED,29,5
+Itpr3,LGIC,IP<sub>3</sub> receptors,LIGAND,3,0
+Itpr2,LGIC,IP<sub>3</sub> receptors,LIGAND,5,0
+Itpr1,LGIC,IP<sub>3</sub> receptors,APPROVED,9,1
+Grin3b,LGIC,Ionotropic glutamate receptors,ORPHAN,0,0
+Grin3a,LGIC,Ionotropic glutamate receptors,ORPHAN,0,0
+Grin2d,LGIC,Ionotropic glutamate receptors,APPROVED,34,2
+Grin2c,LGIC,Ionotropic glutamate receptors,APPROVED,37,5
+Grin2b,LGIC,Ionotropic glutamate receptors,APPROVED,39,3
+Grin2a,LGIC,Ionotropic glutamate receptors,APPROVED,39,2
+Grin1,LGIC,Ionotropic glutamate receptors,LIGAND,21,0
+Grik5,LGIC,Ionotropic glutamate receptors,LIGAND,6,0
+Grik4,LGIC,Ionotropic glutamate receptors,LIGAND,6,0
+Grik3,LGIC,Ionotropic glutamate receptors,LIGAND,7,0
+Chrna1,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,11,5
+Grik2,LGIC,Ionotropic glutamate receptors,LIGAND,13,0
+Grid2,LGIC,Ionotropic glutamate receptors,ORPHAN,0,0
+Gabrr1,LGIC,GABA<sub>A</sub> receptors,LIGAND,14,0
+Grid1,LGIC,Ionotropic glutamate receptors,ORPHAN,0,0
+Gria4,LGIC,Ionotropic glutamate receptors,APPROVED,21,3
+Gria3,LGIC,Ionotropic glutamate receptors,APPROVED,21,3
+Gria2,LGIC,Ionotropic glutamate receptors,APPROVED,22,3
+Gria1,LGIC,Ionotropic glutamate receptors,APPROVED,21,3
+Gabra5,LGIC,GABA<sub>A</sub> receptors,APPROVED,46,6
+Glrb,LGIC,Glycine receptors,APPROVED,22,3
+Glra4,LGIC,Glycine receptors,ORPHAN,0,0
+Glra3,LGIC,Glycine receptors,APPROVED,14,2
+Gabrr2,LGIC,GABA<sub>A</sub> receptors,LIGAND,13,0
+Gabrr3,LGIC,GABA<sub>A</sub> receptors,LIGAND,13,0
+Grik1,LGIC,Ionotropic glutamate receptors,LIGAND,22,0
+Chrna2,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,11,1
+Chrna3,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,23,5
+Chrna4,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,30,6
+Gabrb1,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+Gabrb2,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+Gabrb3,LGIC,GABA<sub>A</sub> receptors,LIGAND,3,0
+Gabrg1,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+Gabrg2,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+Gabrg3,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+Gabrd,LGIC,GABA<sub>A</sub> receptors,LIGAND,5,0
+Gabre,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+Gabrq,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+Gabrp,LGIC,GABA<sub>A</sub> receptors,LIGAND,2,0
+P2rx7,LGIC,P2X receptors,APPROVED,36,3
+P2rx6,LGIC,P2X receptors,LIGAND,1,0
+P2rx5,LGIC,P2X receptors,APPROVED,2,1
+P2rx4,LGIC,P2X receptors,APPROVED,21,4
+P2rx3,LGIC,P2X receptors,APPROVED,17,3
+P2rx2,LGIC,P2X receptors,APPROVED,5,1
+P2rx1,LGIC,P2X receptors,APPROVED,13,1
+Chrne,LGIC,Nicotinic acetylcholine receptors  (nACh),ORPHAN,0,0
+Chrnd,LGIC,Nicotinic acetylcholine receptors  (nACh),LIGAND,1,0
+Chrng,LGIC,Nicotinic acetylcholine receptors  (nACh),ORPHAN,0,0
+Chrnb4,LGIC,Nicotinic acetylcholine receptors  (nACh),ORPHAN,0,0
+Chrnb3,LGIC,Nicotinic acetylcholine receptors  (nACh),ORPHAN,0,0
+Chrnb2,LGIC,Nicotinic acetylcholine receptors  (nACh),ORPHAN,0,0
+Chrnb1,LGIC,Nicotinic acetylcholine receptors  (nACh),ORPHAN,0,0
+Chrna10,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,8,1
+Chrna9,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,14,2
+Chrna7,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,34,3
+Chrna6,LGIC,Nicotinic acetylcholine receptors  (nACh),APPROVED,7,1
+Chrna5,LGIC,Nicotinic acetylcholine receptors  (nACh),LIGAND,4,0
+Glra1,LGIC,Glycine receptors,APPROVED,22,4
+Glra2,LGIC,Glycine receptors,APPROVED,21,3
+Thrb,NHR,1A. Thyroid hormone receptors,APPROVED,11,5
+Nr0b2,NHR,0B. DAX-like receptors,LIGAND,1,0
+Nr2e1,NHR,2E. Tailless-like receptors,APPROVED,3,1
+Nr2e3,NHR,2E. Tailless-like receptors,ORPHAN,0,0
+Nr2f1,NHR,2F. COUP-TF-like receptors,ORPHAN,0,0
+Nr2f2,NHR,2F. COUP-TF-like receptors,ORPHAN,0,0
+Nr2f6,NHR,2F. COUP-TF-like receptors,ORPHAN,0,0
+Esr1,NHR,3A. Estrogen receptors,APPROVED,40,16
+Esr2,NHR,3A. Estrogen receptors,APPROVED,30,11
+Esrra,NHR,3B. Estrogen-related receptors,APPROVED,8,1
+Esrrb,NHR,3B. Estrogen-related receptors,APPROVED,5,1
+Nr2c2,NHR,2C. Testicular receptors,APPROVED,2,1
+Esrrg,NHR,3B. Estrogen-related receptors,APPROVED,9,1
+Nr3c1,NHR,3C. 3-Ketosteroid receptors,APPROVED,58,29
+Nr3c2,NHR,3C. 3-Ketosteroid receptors,APPROVED,32,16
+Pgr,NHR,3C. 3-Ketosteroid receptors,APPROVED,24,13
+Nr4a1,NHR,4A. Nerve growth factor IB-like receptors,LIGAND,2,0
+Nr4a2,NHR,4A. Nerve growth factor IB-like receptors,LIGAND,5,0
+Nr4a3,NHR,4A. Nerve growth factor IB-like receptors,LIGAND,1,0
+Nr5a1,NHR,5A. Fushi tarazu F1-like receptors,LIGAND,1,0
+Nr5a2,NHR,5A. Fushi tarazu F1-like receptors,LIGAND,3,0
+Nr6a1,NHR,6A. Germ cell nuclear factor receptors,ORPHAN,0,0
+Ar,NHR,3C. 3-Ketosteroid receptors,APPROVED,48,24
+Nr2c1,NHR,2C. Testicular receptors,ORPHAN,0,0
+Rxrg,NHR,2B. Retinoid X receptors,APPROVED,8,2
+Rxrb,NHR,2B. Retinoid X receptors,APPROVED,8,2
+Thra,NHR,1A. Thyroid hormone receptors,APPROVED,10,5
+Rara,NHR,1B. Retinoic acid receptors,APPROVED,21,8
+Rarb,NHR,1B. Retinoic acid receptors,APPROVED,18,7
+Rarg,NHR,1B. Retinoic acid receptors,APPROVED,19,8
+Ppara,NHR,1C. Peroxisome proliferator-activated receptors,APPROVED,39,9
+Ppard,NHR,1C. Peroxisome proliferator-activated receptors,APPROVED,13,2
+Nr1d1,NHR,1D. Rev-Erb receptors,LIGAND,7,0
+Nr1d2,NHR,1D. Rev-Erb receptors,LIGAND,5,0
+Rora,NHR,1F. Retinoic acid-related orphans,LIGAND,6,0
+Rorb,NHR,1F. Retinoic acid-related orphans,APPROVED,8,3
+Rorc,NHR,1F. Retinoic acid-related orphans,LIGAND,22,0
+Nr1h4,NHR,1H. Liver X receptor-like receptors,APPROVED,22,4
+Nr1h5,NHR,1H. Liver X receptor-like receptors,APPROVED,4,1
+Nr1h3,NHR,1H. Liver X receptor-like receptors,LIGAND,14,0
+Nr1h2,NHR,1H. Liver X receptor-like receptors,LIGAND,18,0
+Vdr,NHR,1I. Vitamin D receptor-like receptors,APPROVED,20,5
+Nr1i2,NHR,1I. Vitamin D receptor-like receptors,APPROVED,25,10
+Nr1i3,NHR,1I. Vitamin D receptor-like receptors,APPROVED,9,3
+Hnf4a,NHR,2A. Hepatocyte nuclear factor-4 receptors,APPROVED,5,2
+Hnf4g,NHR,2A. Hepatocyte nuclear factor-4 receptors,LIGAND,1,0
+Rxra,NHR,2B. Retinoid X receptors,APPROVED,21,3
+Nr0b1,NHR,0B. DAX-like receptors,ORPHAN,0,0
+Pparg,NHR,1C. Peroxisome proliferator-activated receptors,APPROVED,69,16

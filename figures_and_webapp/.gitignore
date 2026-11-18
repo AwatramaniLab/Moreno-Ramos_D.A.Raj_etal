@@ -1,0 +1,8 @@
+data/
+output/
+common/_fonts/
+figures/receptor_targets/code/fonts/
+figures/receptor_targets/frozen/gtopdb_*.csv
+webapp/dopaconnect_hf_space/
+__pycache__/
+.DS_Store
